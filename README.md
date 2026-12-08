@@ -86,7 +86,7 @@ s.close()
 ```
 
 ### client.py
-```
+```py
 import socket
 
 s = socket.socket()
